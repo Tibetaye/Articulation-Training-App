@@ -11,7 +11,7 @@ It also has therapy-style drills, lessons, an interview question bank, mock inte
 
 ## Live app
 
-https://tibetaye.github.io/articulation-training-app/
+https://tibetaye.github.io/Articulation-Training-App/
 
 ## Notes
 
